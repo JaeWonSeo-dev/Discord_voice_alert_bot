@@ -1,0 +1,13 @@
+{
+  "name": "discord-voice-alert-bot",
+  "version": "0.1.0",
+  "description": "Notify user B when user A joins voice channel X",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.5"
+  }
+}
